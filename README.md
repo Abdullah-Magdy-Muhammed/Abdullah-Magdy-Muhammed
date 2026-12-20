@@ -1,11 +1,6 @@
 <h1 align="center">Hola bruh this is Abdullah himself!</h1>
 <h3 align="center">A computer science geek, interested in BackEnd, Javascript, Math, DevOps, Docker & BI </h3>
 
-
-<p align="left"><img src="https://github-profile-trophy.vercel.app/?username=Abdullah-Magdy-Muhammed&theme=monokai" alt="abdullahmagdy" /></a> </p>
-
-- 🔭 I’m currently studing on ITI
-- 
 - 🌱 I’m currently Working as **Senior Software Engineer at Link Development**
 - 
 - 👯 I’m looking to collaborate on **Any computer science issuses**
