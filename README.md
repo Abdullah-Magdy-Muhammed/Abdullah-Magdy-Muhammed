@@ -6,13 +6,13 @@
 
 - 🔭 I’m currently studing on ITI
 - 
-- 🌱 I’m currently learning **Professional Web Development & BI**
+- 🌱 I’m currently Working as **Senior Software Engineer at Link Development**
 - 
 - 👯 I’m looking to collaborate on **Any computer science issuses**
 - 
 - 🤔 I’m looking for help with **FastAPI, Dealing with servers**
 - 
-- 💬 Ask me about **C, C++, C#, HTML, CSS, Bootstrap, JS, Typescript, Angular, Asp.Net MVC & API**
+- 💬 Ask me about **C, C++, C#, HTML, CSS, Bootstrap, JS, Typescript, Angular, Asp.Net MVC, Power Platform, Dynamics 365 & API**
 - 
 - 📫 How to reach me: **magdyabdullah200@gmail.com**
 
