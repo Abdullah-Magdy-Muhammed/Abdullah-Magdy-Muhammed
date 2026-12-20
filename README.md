@@ -4,7 +4,6 @@
 - 🌱 I’m currently Working as **Senior Software Engineer at Link Development**
 - 👯 I’m looking to collaborate on **Any computer science issuses**
 - 💬 Ask me about **C, C++, C#, HTML, CSS, Bootstrap, JS, Typescript, Angular, Asp.Net MVC, Power Platform, Dynamics 365 & API**
-- 
 - 📫 How to reach me: **magdyabdullah200@gmail.com**
 
 <h3 align="left">Languages and Tools:</h3>
