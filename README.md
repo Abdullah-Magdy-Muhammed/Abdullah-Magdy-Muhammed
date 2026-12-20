@@ -1,12 +1,8 @@
 <h1 align="center">Hola bruh this is Abdullah himself!</h1>
-<h3 align="center">A computer science geek, interested in BackEnd, Javascript, Math, DevOps, Docker & BI </h3>
+<h3 align="center">A computer science geek, interested in BackEnd, Javascript, Power Platform, Dynamics 365 & Azure </h3>
 
 - 🌱 I’m currently Working as **Senior Software Engineer at Link Development**
-- 
 - 👯 I’m looking to collaborate on **Any computer science issuses**
-- 
-- 🤔 I’m looking for help with **FastAPI, Dealing with servers**
-- 
 - 💬 Ask me about **C, C++, C#, HTML, CSS, Bootstrap, JS, Typescript, Angular, Asp.Net MVC, Power Platform, Dynamics 365 & API**
 - 
 - 📫 How to reach me: **magdyabdullah200@gmail.com**
